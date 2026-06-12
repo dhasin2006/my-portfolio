@@ -1,0 +1,6 @@
+{
+  "name": "Dhasin Chandhiran Portfolio",
+  "description": "Interactive futuristic coding & AI portfolio for Dhasin Chandhiran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
